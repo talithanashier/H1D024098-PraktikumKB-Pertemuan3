@@ -53,4 +53,4 @@ system.compute()
 print("Stok_makanan:",system.output['stok_makanan'])
 
 stok_makanan.view(sim=system)
-input('Tekan ENTER uuntuk melanjutkan')
+input('Tekan ENTER untuk melanjutkan')
